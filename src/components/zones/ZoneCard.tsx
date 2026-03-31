@@ -4,7 +4,7 @@ export const ZoneCard = ({ zone }: any) => {
 
   const toggleZone = async () => {
 
-    await fetch("https://zoneflowserver2.onrender.com", {
+    await fetch("https://zoneflowserver2.onrender.com/control", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
